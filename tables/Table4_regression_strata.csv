@@ -1,0 +1,13 @@
+﻿Ascertainment stratum,Adjusted OR (95% CI),P
+All screened (tests ≥1),"12,279",
+  Stage 1 (vs no AKI),2.57 (2.06-3.21),<0.001
+  Stage 2 (vs no AKI),3.07 (2.30-4.11),<0.001
+  Stage 3 (vs no AKI),3.26 (2.34-4.53),<0.001
+Tests ≥2,"9,941",
+  Stage 1 (vs no AKI),3.69 (2.90-4.70),<0.001
+  Stage 2 (vs no AKI),4.42 (3.25-6.01),<0.001
+  Stage 3 (vs no AKI),4.69 (3.30-6.65),<0.001
+Tests ≥3,"6,920",
+  Stage 1 (vs no AKI),3.36 (2.54-4.45),<0.001
+  Stage 2 (vs no AKI),4.45 (3.18-6.22),<0.001
+  Stage 3 (vs no AKI),4.63 (3.16-6.79),<0.001

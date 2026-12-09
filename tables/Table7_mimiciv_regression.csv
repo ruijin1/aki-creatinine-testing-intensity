@@ -1,0 +1,13 @@
+﻿Ascertainment stratum,Adjusted OR (95% CI),P
+All stays,"94,458",
+  Stage 1 vs no AKI,2.90 (2.76-3.05),<0.001
+  Stage 2 vs no AKI,6.15 (5.74-6.59),<0.001
+  Stage 3 vs no AKI,8.24 (7.75-8.76),<0.001
+Tests >=2,"90,549",
+  Stage 1 vs no AKI,3.18 (3.02-3.34),<0.001
+  Stage 2 vs no AKI,6.70 (6.25-7.19),<0.001
+  Stage 3 vs no AKI,8.95 (8.41-9.53),<0.001
+Tests >=3,"78,086",
+  Stage 1 vs no AKI,3.07 (2.91-3.23),<0.001
+  Stage 2 vs no AKI,6.43 (5.99-6.91),<0.001
+  Stage 3 vs no AKI,8.63 (8.09-9.20),<0.001

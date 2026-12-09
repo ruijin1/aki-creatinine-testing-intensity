@@ -1,0 +1,66 @@
+{
+  "title": "Supplementary Data 1: derived datasets and analysis code for \"Creatinine testing intensity and the measured incidence of acute kidney injury in 156,884 critically ill adults and children\"",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-09",
+  "version": "1.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Jin, Rui",
+      "affiliation": "Department of Neonatal Medical Center, Lianyungang Maternal and Child Health Hospital, Lianyungang, China",
+      "orcid": "0009-0001-1803-3420"
+    },
+    {
+      "name": "Zhang, Xingyu",
+      "affiliation": "Department of Neonatal Medical Center, Lianyungang Maternal and Child Health Hospital, Lianyungang, China"
+    },
+    {
+      "name": "Yang, Shouhong",
+      "affiliation": "Department of Neonatal Medical Center, Lianyungang Maternal and Child Health Hospital, Lianyungang, China"
+    },
+    {
+      "name": "Xu, Lu",
+      "affiliation": "Department of Neonatal Medical Center, Lianyungang Maternal and Child Health Hospital, Lianyungang, China"
+    },
+    {
+      "name": "Gao, Yan",
+      "affiliation": "Department of Neonatal Medical Center, Lianyungang Maternal and Child Health Hospital, Lianyungang, China"
+    }
+  ],
+  "keywords": [
+    "acute kidney injury",
+    "ascertainment bias",
+    "surveillance bias",
+    "creatinine testing",
+    "KDIGO criteria",
+    "incidence estimation",
+    "paediatric intensive care",
+    "critical care",
+    "MIMIC-IV",
+    "MIMIC-III",
+    "reproducibility"
+  ],
+  "description": "<p>Derived datasets and analysis code for the manuscript <i>Creatinine testing intensity and the measured incidence of acute kidney injury in 156,884 critically ill adults and children</i>.</p><p><b>Contents.</b> Four derived analysis datasets (12,279 paediatric admissions from PIC; two MIMIC-IV extracts of 94,458 stays each with different creatinine counting windows; the MIMIC-IV regression extract), eight summary tables byte-identical to those published, all analysis code, a data dictionary, a STROBE checklist, and a note listing the analyses that require the restricted source databases.</p><p><b>Reproduction.</b> Unzip anywhere and run <code>python code/run_all.py</code>. It rebuilds every derivable table and figure, compares the rebuilt tables against the published ones, and exits non-zero if any check fails. <code>code/verify_numbers.py</code> re-derives 121 headline numbers; all pass on this release.</p><p><b>Not included.</b> The source databases are not redistributed. PIC: http://pic.nbscn.org and https://physionet.org/content/picdb/1.1.0/. MIMIC-III v1.4: https://physionet.org/content/mimiciii/1.4/. MIMIC-IV v1.0: https://physionet.org/content/mimiciv/1.0/. All require registration, training and a signed data-use agreement.</p><p><b>Licences.</b> Derived data CC BY 4.0; code MIT. No direct identifiers; the extracts contain no dates.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-020-0355-4",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01899-x",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/sdata.2016.35",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
